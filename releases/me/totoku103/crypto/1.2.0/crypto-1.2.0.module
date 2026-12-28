@@ -1,0 +1,92 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.totoku103",
+    "module": "crypto",
+    "version": "1.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.commons",
+          "module": "commons-math3",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "crypto-1.2.0.jar",
+          "url": "crypto-1.2.0.jar",
+          "size": 112451,
+          "sha512": "4d89cfb8384aadfd6e07a46b25af15ada9407d3d60338a5f609919e1ed3767875aab4d29bb6546c5c413553affa5062e91e681681a07c81abdae0b706ab4e994",
+          "sha256": "39cd185f401b27fd6274f79211f111695bafd073d2211e50c38496e1d2e2775c",
+          "sha1": "0d72e5c67c11db76234f4973f8a953dd5092100e",
+          "md5": "5741f96b9e98ad736f8b490a41565652"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.4.5-jre"
+          }
+        },
+        {
+          "group": "org.bouncycastle",
+          "module": "bcprov-jdk18on",
+          "version": {
+            "requires": "1.81"
+          }
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-math3",
+          "version": {
+            "requires": "3.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "crypto-1.2.0.jar",
+          "url": "crypto-1.2.0.jar",
+          "size": 112451,
+          "sha512": "4d89cfb8384aadfd6e07a46b25af15ada9407d3d60338a5f609919e1ed3767875aab4d29bb6546c5c413553affa5062e91e681681a07c81abdae0b706ab4e994",
+          "sha256": "39cd185f401b27fd6274f79211f111695bafd073d2211e50c38496e1d2e2775c",
+          "sha1": "0d72e5c67c11db76234f4973f8a953dd5092100e",
+          "md5": "5741f96b9e98ad736f8b490a41565652"
+        }
+      ]
+    }
+  ]
+}
